@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Лабораторная работа № 10 — jQuery</title>
+
+    <!-- Подключение CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Подключение библиотеки jQuery через CDN -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <!-- Подключение собственного JavaScript-файла -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <main class="container">
+
+        <header class="page-header">
+            <h1 id="pageTitle">Лабораторная работа № 10</h1>
+            <p>Работа с библиотекой jQuery</p>
+        </header>
+
+        <!-- ЗАДАНИЕ 1. Селекторы и манипуляции -->
+        <section class="card">
+
+            <h2>Задание 1. Основы jQuery</h2>
+
+            <p class="description">Мой список дел:</p>
+
+            <ul id="taskList">
+                <li>Изучить HTML</li>
+                <li>Изучить CSS</li>
+                <li>Изучить JavaScript</li>
+                <li>Выполнить лабораторную работу</li>
+            </ul>
+
+            <button type="button" id="changeListBtn">
+                Выполнить действия jQuery
+            </button>
+
+        </section>
+
+
+        <!-- ЗАДАНИЕ 2. События и формы -->
+        <section class="card">
+
+            <h2>Задание 2. Работа с формой</h2>
+
+            <form id="userForm">
+
+                <div class="form-group">
+                    <label for="name">Имя:</label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        placeholder="Введите ваше имя"
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Пароль:</label>
+
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="Введите пароль"
+                    >
+                </div>
+
+                <button type="submit">
+                    Отправить
+                </button>
+
+            </form>
+
+            <!-- Вывод приветствия или сообщения об ошибке -->
+            <div id="result" class="message" aria-live="polite"></div>
+
+        </section>
+
+
+        <footer>
+            Лабораторная работа № 10 | Работа с jQuery
+        </footer>
+
+    </main>
+
+</body>
+</html>
